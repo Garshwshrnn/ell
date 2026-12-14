@@ -1,0 +1,4 @@
+# ell
+
+Whiteboard: https://miro.com/welcomeonboard/SThEVnJGNkpuejArNHJjTTFmMk5xV2pja0lPbVlQVC9PWnR5aUdUeGVPUXI2VjV2b3dtS2VJMk1rdk9iSFRwZURYd1lCWDd4YVI1dko0ZDVNQXgxbUNkTTYrZVNyaWFmSEZER1RqNEZ2dGt3UHQ0N2xYUisrQUF4OFBITGtKZkFnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=383587379117
+GSheets: https://docs.google.com/spreadsheets/d/18HQU3_OlycLFocGMwowGuQfGSrDlH4EJPEjVKfXRBd0/edit?usp=sharing
