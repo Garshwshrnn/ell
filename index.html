@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page Title</title>
+</head>
+<body>
+
+<h1>This is a Heading</h1>
+<p>This is a paragraph.</p>
+
+
+<script src="https://unpkg.com/axios/dist/axios.min.js">
+</script>
+<script>
+
+// Source - https://stackoverflow.com/a/71484399
+// Posted by Arnav Mishra, modified by community. See post 'Timeline' for change history
+// Retrieved 2026-12-22, License - CC BY-SA 4.0
+
+(async() => {
+const res = await axios.get("https://raw.githubusercontent.com/arnav7633/tej.js/main/tsconfig.json");
+console.log("testing");
+console.log(res.data);
+})()
+
+
+</script>
+</body>
+</html>
