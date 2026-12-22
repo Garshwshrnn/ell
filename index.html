@@ -5,7 +5,7 @@
 </head>
 <body>
 
-<h1>This is a Heading</h1>
+<h1 id="lol">This is a Heading</h1>
 <p>This is a paragraph.</p>
 
 
@@ -18,9 +18,10 @@
 // Retrieved 2026-12-22, License - CC BY-SA 4.0
 
 (async() => {
-const res = await axios.get("https://raw.githubusercontent.com/arnav7633/tej.js/main/tsconfig.json");
-console.log("testing");
-console.log(res.data);
+  lol.innerHTML = "running";
+  const res = await axios.get("https://raw.githubusercontent.com/Garshwshrnn/ell/main/hexagons/readingRoom/bookshelf/entry00001.txt");
+  lol.innerHTML = "testing.";
+  lol.innerHTML = res.data;
 })()
 
 
