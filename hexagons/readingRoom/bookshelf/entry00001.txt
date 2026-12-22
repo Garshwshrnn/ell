@@ -1,1 +1,3 @@
+this is content inside ell/hexagons/readingRoom/bookshelf/"entry00001.txt" in main
+
 then our light support systems can fight it out
