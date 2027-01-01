@@ -38,10 +38,12 @@
 
   <pre id="viewer">Select file</pre>
 
-  <script>
+
+
+
+  <script id="opening script">
   const viewer = document.getElementById('viewer');
   
-  const baseFilePath = './hexagons/readingRoom/bookshelf/'; //dont set this as a constant, make it so it gets set somehow
   const selectionFileElement = document.getElementById('selectionForm');
   
   const testUrl = 'https://raw.githubusercontent.com/react/react/main/LICENSE';
@@ -49,15 +51,16 @@
   const openBtn = document.getElementById('openButton');
   openBtn.addEventListener('click', openSelectedFile);
   
-  function openSelectedFile(){
+  async function openSelectedFile(){
   	viewer.innerHTML = "Loading text..."; 
     const myUrl = buildSelectedUrl();
     
-    openUrl(myUrl);
+    await openUrl(myUrl);
   }
   
   function buildSelectedUrl(){
   	const selectedFileName = selectionFileElement.value;  //obtain selection
+    const baseFilePath = getBaseFilePath();
     
     switch(selectedFileName) {
 	  case "MIT License":
@@ -75,10 +78,17 @@
     
     return baseFilePath + selectedFileName;
   }
+  function getBaseFilePath(){
+	return './hexagons/readingRoom/bookshelf/';
+  }
   
-  function openUrl(myUrl){
-
-    fetch(myUrl)
+  async function openUrl(myUrl){
+  	const text = await fetchText(myUrl);
+    viewer.textContent = text;
+  }
+  async function fetchText(myUrl){
+  	let myText = "not fetching";
+    await fetch(myUrl)
       .then(response => {
         if (!response.ok) {
           throw new Error(`HTTP error! Status: ${response.status}`);
@@ -86,13 +96,20 @@
         return response.text();
       })
       .then(text => {
-        document.getElementById('viewer').textContent = text;
+        myText = text;
       })
       .catch(error => {
-        document.getElementById('viewer').textContent = 'Error loading file: ' + error.message;
+        myText = 'Error loading file: ' + error.message;
       });
+      
+    return myText;
   }
   
+  </script>
+  <script id="selection">
+  function getFileDirectory(){
+  	
+  }
   </script>
 
 </body>
