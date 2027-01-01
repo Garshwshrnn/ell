@@ -1,0 +1,15 @@
+hexagons
+/readingRoom
+-/bookshelf
+--entry00001.txt
+--entry00002.txt
+-/corkboard
+--entry00003.txt
+--entry00004.txt
+/kitchen
+-/fridge
+--entry00005.txt
+--entry00006.txt
+-/diningTable
+--entry00007.txt
+--entry00008.txt
