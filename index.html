@@ -78,13 +78,11 @@
     
     return baseFilePath + selectedFileName;
   }
-  function getBaseFilePath(){
-	return './hexagons/readingRoom/bookshelf/';
-  }
   
   async function openUrl(myUrl){
   	const text = await fetchText(myUrl);
     viewer.textContent = text;
+    console.log(text);
   }
   async function fetchText(myUrl){
   	let myText = "not fetching";
@@ -107,9 +105,46 @@
   
   </script>
   <script id="selection">
-  function getFileDirectory(){
-  	
+  async function getFileDirectory(){
+  	const text = 
+  `hexagons
+/readingRoom
+-/bookshelf
+--entry00001.txt
+--entry00002.txt
+-/corkboard
+--entry00003.txt
+--entry00004.txt
+/kitchen
+-/fridge
+--entry00005.txt
+--entry00006.txt
+-/diningTable
+--entry00007.txt
+--entry00008.txt
+  `;
+    await fetchText('./hexagons/fileDirectory.txt');
+    let x = text.split(/\r?\n/);
+    console.log(x);
+    return x;
   }
+  const fileDir = getFileDirectory();  
+  
+  const prelim = "./hexagons";
+  function getBaseFilePath(){
+	  return prelim+'/readingRoom/bookshelf/';
+  }
+  function lookForLess(array, check, intialIndex){
+  	let found = false;
+    while(!found){
+      f
+    }
+  	const lines = text.split(/\r?\n/);
+  }
+  function generateOption(){
+
+  }
+  
   </script>
 
 </body>
